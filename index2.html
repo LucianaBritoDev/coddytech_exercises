@@ -1,0 +1,136 @@
+<!-- Neste projeto, você criará uma página de inscrição em eventos usando HTML.
+ A página incluirá um cabeçalho com o nome do evento, uma agenda exibida em uma tabela, um formulário de inscrição com vários campos de entrada e um rodapé com links para redes sociais.
+ Este projeto combina todos os conceitos que você aprendeu para construir uma página web completa. 
+Crie um documento HTML vazio do zero, não esqueça das tags html e body.-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição em Eventos - Tech Conference Brasil 2026</title>
+</head>
+<body>
+    <!-- Cabeçalho com o nome do evento -->
+    <header 
+        <div>
+           <h1>Tech Conference Brasil 2026</h1>
+           <p>A maior conferência de tecnologia do ano!</p>
+           <img src="https://img.freepik.com/free-photo/painting-mountain-lake-with-mountain-background_188544-9126.jpg" alt="Banner do evento" width="600" height="250">
+        </div>
+    </header>
+    
+    <!-- Agenda em tabela -->
+    <section>
+        <h2>Agenda do Evento</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Palestra</th>
+                    <th>Palestrantes</th>
+                    <th>Local</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>09:00 - 10:00</td>
+                    <td>Introdução à Web</td>
+                    <td>João Silva</td>
+                    <td>Auditório A</td>
+                </tr>
+                <tr>
+                    <td>10:15 - 11:15</td>
+                    <td>HTML e Semântica</td>
+                    <td>Maria Santos</td>
+                    <td>Auditório B</td>
+                </tr>
+                <tr>
+                    <td>11:30 - 12:30</td>
+                    <td>CSS Avançado</td>
+                    <td>Pedro Costa</td>
+                    <td>Auditório C</td>
+                </tr>
+                <tr>
+                    <td>13:30 - 14:30</td>
+                    <td>JavaScript Essencial</td>
+                    <td>Ana Oliveira</td>
+                    <td>Auditório D</td>
+                </tr>
+                <tr>
+                    <td>14:45 - 15:45</td>
+                    <td>Frameworks Modernos</td>
+                    <td>Lucas Ferreira</td>
+                    <td>Auditório E</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Formulário de inscrição -->
+    <section>
+        <h2>Formulário de Inscrição</h2>
+        <form>
+            <fieldset>
+                <legend>Informações Pessoais</legend>
+                
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+
+                <label for="empresa">Empresa:</label>
+                <input type="text" id="empresa" name="empresa">
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações de Inscrição</legend>
+                
+                <label for="profissao">Profissão:</label>
+                <input type="text" id="profissao" name="profissao">
+
+                <label for="experiencia">Experiência:</label>
+                <select id="experiencia" name="experiencia">
+                    <option value="">Selecione uma opção</option>
+                    <option value="iniciante">Iniciante</option>
+                    <option value="intermediario">Intermediário</option>
+                    <option value="avancado">Avançado</option>
+                </select>
+
+                <label>Interesses:</label>
+                <input type="checkbox" id="web" name="interesses" value="web">
+                <label for="web">Desenvolvimento Web</label>
+                
+                <input type="checkbox" id="mobile" name="interesses" value="mobile">
+                <label for="mobile">Desenvolvimento Mobile</label>
+                
+                <input type="checkbox" id="ia" name="interesses" value="ia">
+                <label for="ia">Inteligência Artificial</label>
+
+                <label for="comentarios">Comentários Adicionais:</label>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea>
+            </fieldset>
+
+            <button type="submit">Inscrever-se</button>
+            <button type="reset">Limpar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé com links para redes sociais -->
+    <footer>
+        <h3>Siga-nos nas Redes Sociais</h3>
+        <ul>
+            <li><a href="#" target="_blank">Twitter</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+            <li><a href="#" target="_blank">YouTube</a></li>
+            <li><a href="#" target="_blank">Facebook</a></li>
+        </ul>
+        <p>&copy; 2026 Tech Conference Brasil. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
